@@ -1,0 +1,17 @@
+contacts:
+  type: objects
+  default: []
+  schema:
+    name: contact
+    identifier: username
+    properties:
+      username:
+        type: string
+        required: true
+        validations:
+          min_length: 1
+      email:
+        type: string
+        required: true
+        validations:
+          min_length: 3

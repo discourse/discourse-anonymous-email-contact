@@ -1,0 +1,15 @@
+en:
+  theme_metadata:
+    description: "Shows an Email (mailto) button to anonymous visitors on the user card and profile for a configurable list of users."
+    settings:
+      contacts:
+        description: "Users who should show an Email button to logged-out visitors. The email address is public — it appears in the page HTML and the mailto: link — so only use addresses meant to be public."
+        schema:
+          properties:
+            username:
+              label: "Username"
+              description: "The exact username (case-insensitive) to attach the Email button to."
+            email:
+              label: "Email address"
+              description: "Public email address used in the mailto: link."
+  email_button_label: "Email"
